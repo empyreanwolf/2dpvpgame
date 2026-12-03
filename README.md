@@ -5,7 +5,8 @@
 ## Design decisions so far
 - 1v1 / 2v2; **2v2 is the main mode**. Free-for-all chaos, no friendly fire.
 - Short rounds, first team to 5 round wins takes the match.
-- **Comeback:** after each round, every player on the losing team picks 1 of 3 cards. Winners get nothing. Cards persist for the whole match.
+- **Comeback:** after each round, every player on the losing team picks 1 of 3 cards. Cards persist for the whole match.
+- **Winners' consolation:** each winner spins a **wheel of fortune** for a small random bonus (+HP, +speed, +fire rate, +damage, +shield, or a MISS). No choice, always weaker than a loser's card.
 - **Counter-build (rock-paper-scissors)**, two layers:
   - Weapons: RAPID (SMG), SPREAD (shotgun), PIERCE (sniper)
   - Defenses: ARMOR (+30 HP), DODGE (+speed, +1 jump), SHIELD (+30 shield/round)
